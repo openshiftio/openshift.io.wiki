@@ -42,6 +42,11 @@ oc delete all --all -n ${ID}-stage
 oc delete all --all -n ${ID}-run
 ```
 
+In addition jenkins holds an organization for your user that if not removed
+will keep having pipelines showing up. To remove that do the following:
+
+Go to the URL `https://jenkins-${ID}-jenkins.8a09.starter-us-east-2.openshiftapps.com/job/${ID}/`
+then click "Delete Organisation
 
 ### I already have a project I had created in my OpenShift Online account.
 
