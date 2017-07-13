@@ -50,7 +50,7 @@ then click "Delete Organisation
 
 ### How do I clean-up all Che workspaces in my OpenShift Online
 
-From a running workspace click on the gray arrow on the top left corner of the workspace. The Che dashboard will open. You can now select all the workspaces and click on Delete to remove them all. 
+From a running workspace click on the gray arrow on the top left corner of the workspace (or go to URL `https://che-${ID}-che.8a09.starter-us-east-2.openshiftapps.com/dashboard`). The Che dashboard will open and you can select all the workspaces and delete them. 
 
 ### I already have a project I had created in my OpenShift Online account.
 
@@ -239,9 +239,9 @@ Delete all the build resources by doing a `oc delete build --all`
 
 There are at least 3 interesting Che logs you can look at if you are looking for details of Che bahviour:
 
-- che wsmaster (Che-server) logs
-- wsagent logs
-- bayesian (recomendation) language server logs
+- Che server (wsmaster) logs
+- Che workspace (wsagent) logs
+- Recommendation (bayesian) language server logs
 
 Here are some commands that should help:
 
@@ -251,18 +251,18 @@ TOKEN=<your oso token>
 oc login https://api.starter-us-east-2.openshift.com --token=${TOKEN}
 oc project ${ID}-che
 
-# get wsagent logs
-WS_POD_ID=$(oc get pods -o=custom-columns=NAME:.metadata.name --no-headers | grep che-ws)
-oc rsh ${WS_POD_ID} \
-     sh -c "cat /home/user/che/ws-agent/logs/*/*/*/catalina-0.log"
-
-# get bayesian logs
-oc rsh ${WS_POD_ID} \
-     sh -c "cat /projects/bayesian.log" # bayesian.log will move to /home/user/che/ls-bayesian
-
-# get wsmaster logs
+# get che server logs
 MASTER_POD_ID=$(oc get pods -o=custom-columns=NAME:.metadata.name --no-headers | grep che-[0-9])
 oc logs ${MASTER_POD_ID}
+
+# get workspace logs
+WS_POD_ID=$(oc get pods -o=custom-columns=NAME:.metadata.name --no-headers | grep che-ws)
+oc rsh ${WS_POD_ID} \
+     sh -c "cat /home/user/che/ws-agent/logs/catalina-0.log"
+
+# get bayesian LS logs
+oc rsh ${WS_POD_ID} \
+     sh -c "cat /home/user/che/ls-bayesian/bayesian.log" 
 ```
 
 ### I am seeing an error when I create a new project - what should I do?
