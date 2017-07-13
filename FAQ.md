@@ -48,6 +48,10 @@ will keep having pipelines showing up. To remove that do the following:
 Go to the URL `https://jenkins-${ID}-jenkins.8a09.starter-us-east-2.openshiftapps.com/job/${ID}/`
 then click "Delete Organisation
 
+### How do I clean-up all Che workspaces in my OpenShift Online
+
+From a running workspace click on the gray arrow on the top left corner of the workspace. The Che dashboard will open. You can now select all the workspaces and click on Delete to remove them all. 
+
 ### I already have a project I had created in my OpenShift Online account.
 
 Assuming your old project is `pke-test1` and your OpenShift.io username is `pkettman`, this might cause your pipelines to not show up since there is no `pkettman` namespace.
