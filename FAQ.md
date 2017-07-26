@@ -56,11 +56,11 @@ From a running workspace click on the gray arrow on the top left corner of the w
 
 For your OSO username of `ID` the following resources are used
 
-* namespace ${ID}: contains your BuildConfigs and Builds of any pipelines along with a `jenkins` Service. If running integration tests these will run pods in this namespace. You should not have a jenkins here though. By default on OSO if you create a BuildConfig with a pipeline then OSO will lazily create a Jenkins here. Though we use a `jenkins` service here to prevent that. If one gets created you will probably wanna delete your `jenkins` `DeploymentConfig, ReplicationControllers` and `Pods`
-* namespace: ${ID}-stage: the stage environments for your apps you stage via pipelines
-* namespace: ${ID}-run: the main running environment for your apps you promote from staging via pipelines
-* namespace: ${ID}-che: contains your Che workspaces
-* namespace: ${ID}-jenkins: contains your Jenkins master pod along with the `content-repository` for storing released artifacts. Also contains any S2I `Build` objects used inside a pipeline and any build pipeline pods.
+* `namespace ${ID}`: contains your BuildConfigs and Builds of any pipelines along with a `jenkins` Service. If running integration tests these will run pods in this namespace. You should not have a jenkins here though. By default on OSO if you create a BuildConfig with a pipeline then OSO will lazily create a Jenkins here. Though we use a `jenkins` service here to prevent that. If one gets created you will probably wanna delete your `jenkins` `DeploymentConfig, ReplicationControllers` and `Pods`
+* `namespace: ${ID}-stage`: the stage environments for your apps you stage via pipelines
+* `namespace: ${ID}-run`: the main running environment for your apps you promote from staging via pipelines
+* `namespace: ${ID}-che`: contains your Che workspaces
+* `namespace: ${ID}-jenkins`: contains your Jenkins master pod along with the `content-repository` for storing released artifacts. Also contains any S2I `Build` objects used inside a pipeline and any build pipeline pods.
 
 
 ### I already have a project I had created in my OpenShift Online account.
