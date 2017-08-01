@@ -30,7 +30,7 @@ This will cause issues with creating your QuickStart projects and pipelines.
 
 In OpenShift Online, go to the Help question mark (?) in the upper right. 
  1. Select "Command Line Tools"
- 2. If you have not done so already download the `oc` binary via the link on that page and put it on your `$PATH` environment variable
+ 2. If you have not done so already download the `oc` binary for your platform via the link on that page and put it on your `$PATH` environment variable
  3. Use the copy icon to copy the first command to get your token
  4. Paste that into a terminal
  5. Download the [gofabric8 binary](https://github.com/fabric8io/gofabric8/releases) for your platform and add the `gofabric8` binary to your `$PATH` environment variable
