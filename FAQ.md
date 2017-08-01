@@ -33,7 +33,8 @@ In OpenShift Online, go to the Help question mark (?) in the upper right.
  2. Use the copy icon to copy the first command to get your token
  3. Paste that into a terminal
  4. Download the [gofabric8 binary](https://github.com/fabric8io/gofabric8/releases) for your platform
- 5. Type the following command:
+ 5. Add the `gofabric8` binary to your `$PATH` environment variable
+ 6. Type the following command:
 
 ```
 gofabric8 clean tenant
