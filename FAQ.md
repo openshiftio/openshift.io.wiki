@@ -26,27 +26,35 @@ This will cause issues with creating your QuickStart projects and pipelines.
 
 
 
-### How do I clean-up all apps and builds in my OpenShift Online 
+### How do I clean-up all apps and pipelines in my OpenShift Online 
 
 In OpenShift Online, go to the Help question mark (?) in the upper right. 
  1. Select "Command Line Tools"
  2. Use the copy icon to copy the first command to get your token
  3. Paste that into a terminal
- 4. Use the commands listed below, substituting `${ID}` for your account login ID
+ 4. Download the [gofabric8 binary](https://github.com/fabric8io/gofabric8/releases) for your platform
+ 5. Type the following command:
 
 ```
-oc delete bc --all -n ${ID}
-oc delete build --all -n ${ID}
-oc delete all --all -n ${ID}-test
-oc delete all --all -n ${ID}-stage
-oc delete all --all -n ${ID}-run
+gofabric8 clean tenant
 ```
 
-In addition jenkins holds an organization for your user that if not removed
-will keep having pipelines showing up. To remove that do the following:
+This will remove all pipelines, jenkins jobs and deployed apps. It will also clean out the various `Persistent Volumes` in your account for the jenkins jobs, the content repository (where released and versioned artifacts go like pom.xml files, jars, kubernetes manifests etc) and the local maven repository used as a persistent cache to speed up builds and reduce noise in build logs.
 
-Go to the URL `https://jenkins-${ID}-jenkins.8a09.starter-us-east-2.openshiftapps.com/job/${ID}/`
-then click "Delete Organisation
+If you wish to just clean up different parts of your tenant you can try the fine grained commands like:
+
+```
+gofabric8 clean jenkins
+gofabric8 clean content-repo
+gofabric8 clean maven-local-repo
+gofabric8 clean apps
+```
+You can use the help to get more information:
+
+```
+gofabric8 help clean
+gofabric8 help clean jenkins
+```
 
 ### How do I clean-up all Che workspaces in my OpenShift Online
 
