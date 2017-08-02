@@ -5,7 +5,7 @@ OpenShift.io is a cloud-native development environment for planning, creating an
 To ship better software development teams need a modern, integrated DevOps toolchain. No team should spend weeks configuring and maintaining those tools. OpenShift.io’s pre-integrated toolchain starts teams in minutes with zero install and zero configuration.
 
 ## Where do I go with questions and feedback?
-First check the technical FAQ. You can also contact the product team on:
+First check the [technical FAQ](https://github.com/openshiftio/openshift.io/wiki/FAQ). You can also contact the product team on:
 - IRC at #openshiftio on irc.freenode.net
 - Mattermost in the #openshiftio channel ([sign up is free](https://chat.openshift.io/signup_user_complete/?id=a63r5u4ubiydjqhxr814syohja))
 - If you want a 1:1 feedback session email openshiftio@redhat.com 
