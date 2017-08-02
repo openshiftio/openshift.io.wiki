@@ -4,11 +4,10 @@
 Click on the `Register Now` link in the landing page, and sign-in using your `@redhat.com` account.
 
 ### I am an approved user, but I'm unable to get past the landing page.
-< to be filled in >
+Try hitting https://openshift.io/openshiftio and then logging in.
 
 ### The username in Keycloak is different than what I see on OpenShift.io
-This is a bug which is being fixed in https://github.com/almighty/almighty-core/pull/1367 
-After this PR is merged, re-login to OpenShift.io to be able to see your updated username.
+Re-login to OpenShift.io to be able to see your updated username. This was fixed as part of https://github.com/almighty/almighty-core/pull/1367 
 
 ### My username on OpenShift.io is different than the name of the project created in my OpenShift Online account
 The reason is unknown as of now, however the debugging session was successful in resolving this for `chmouel`
