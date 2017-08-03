@@ -7,12 +7,18 @@ Click on the `Register Now` link in the landing page, and sign-in using your `@r
 Try hitting https://openshift.io/openshiftio and then logging in.
 
 ### The username in Keycloak is different than what I see on OpenShift.io
-Re-login to OpenShift.io to be able to see your updated username. This was fixed as part of https://github.com/almighty/almighty-core/pull/1367 
+Re-login to OpenShift.io to be able to see your updated username. This was fixed as part of https://github.com/fabric8-services/fabric8-wit/pull/1367
 
 ### My username on OpenShift.io is different than the name of the project created in my OpenShift Online account
 The reason is unknown as of now, however the debugging session was successful in resolving this for `chmouel`
 This will cause issues with creating your QuickStart projects and pipelines.
 ( need to fill in details ) 
+
+### Unable to configure pipelines because of mismatching username
+```
+Something went wrong configuring your pipelines and environments as the OpenShift Project 'jfchevrette' is not accessible to you or does not exist.
+```
+This happens if you would have changed your username outside the allowed workflow, which is strongly NOT recommended. To resolve this issue, update your username in https://sso.openshift.io/auth/realms/fabric8/account/identity and re-login to OpenShift.io
 
 ### How do I update my tenant ?
 
