@@ -20,6 +20,10 @@ OpenShift.io is designed to support the latest releases of most browsers. Curren
 
 ## Opera
 * not supported at this time
+
+## Mobile Browsers
+* not supported at this time
+
 ----
 
 ## Beta and Developer builds
