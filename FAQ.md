@@ -14,6 +14,9 @@ The reason is unknown as of now, however the debugging session was successful in
 This will cause issues with creating your QuickStart projects and pipelines.
 ( need to fill in details ) 
 
+### How do I change my password ?
+Visit Red Hat Developers and change your password there.
+
 ### Unable to configure pipelines because of mismatching username
 ```
 Something went wrong configuring your pipelines and environments as the OpenShift Project 'jfchevrette' is not accessible to you or does not exist.
