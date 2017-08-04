@@ -213,7 +213,7 @@ that will then ensure that the `foo` pipeline is filtered to only show on the `c
 
 ### How do I clean-up all apps and pipelines in my OpenShift Online 
 
-In OpenShift Online, go to the Help question mark (?) in the upper right. 
+In [OpenShift Online](https://console.starter-us-east-2.openshift.com/console/), go to the Help question mark (?) in the upper right. 
  1. Select "Command Line Tools"
  2. If you have not done so already download the `oc` binary for your platform via the link on that page and put it on your `$PATH` environment variable
  3. Use the copy icon to copy the first command to get your token
