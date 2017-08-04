@@ -17,12 +17,6 @@ This will cause issues with creating your QuickStart projects and pipelines.
 ### How do I change my password ?
 Visit Red Hat Developers and change your password there.
 
-### Unable to configure pipelines because of mismatching username
-```
-Something went wrong configuring your pipelines and environments as the OpenShift Project 'jfchevrette' is not accessible to you or does not exist.
-```
-This happens if you would have changed your username outside the allowed workflow, which is strongly NOT recommended. To resolve this issue, update your username in https://sso.openshift.io/auth/realms/fabric8/account/identity and re-login to OpenShift.io
-
 ### How do I update my tenant ?
 
 Your own jenkins, che, etc is running in your OpenShift Online account in the https://console.starter-us-east-2.openshift.com cluster. The Deployment Configs have to be updated every few days. To do so, 
@@ -47,16 +41,6 @@ If the above doesn't work, use the UI:
 
 ### My tenant update does not work
 https://github.com/fabric8io/fabric8-init-tenant/issues/74
-
-### Configured service account doesn't have access
-
-`Unauthorized! Configured service account doesn't have access. Service account may have been revoked. Unauthorized`
-
-* Go to https://sso.openshift.io/auth/realms/fabric8/account/identity
-* Remove and add your Openshift-v3 account.
-* Remove and add your Github account.
-
-
 
 
 # Applications / Resources / OpenShift Online Questions
@@ -95,19 +79,11 @@ oc delete all --all -n pkettman-run
 
 # Projects / Forge Wizard Questions
 
-### My QuickStart project fails to initialise
-
-This happens when the the Openshift-v3 or Github expires.  
-
-* Go to https://sso.openshift.io/auth/realms/fabric8/account/identity
-* Remove and add your Openshift-v3 account.
-* Remove and add your Github account.
-
 
 ### I am seeing an error when I create a new project - what should I do?
 
 The actions that you should take will depend on the nature of the error. The first step to take is to enable the Chrome console log to provide you with detailed information on the any error that you encounter. Some possible project creation errors and their workarounds are:
-* Error code 500 (service error) - This general error is usually accompanied by a second, more specific error. If the second error includes an error code of 400 (bad request), you should try detaching and re-attaching the user’s github account to OSIO here: https://sso.openshift.io/auth/realms/fabric8/account/identity, and then try again to create the a project.
+* Error code 500 (service error) - This general error is usually accompanied by a second, more specific error. If the second error includes an error code of 400 (bad request), you may need to have Red Hat Engineering try detaching and re-attaching your github account to OSIO and then try again to create the a project.
 * Error code 503 (service unavailable) - The most likely cause of this error is that the Jenkins service in you rtenant space is not running. As is described earlier in this FAQ, the workaround is to restart the Jenkins pod, and then try again to create the a project.
 * Error code 401 (permissions error) - This is an intermittent error related to the creation of the project's code repository in github. If you see this error, just try again to create a new project.
 * Error in the Jenkins log that indicates that the project's jar file cannot be found - The problem is that the project is running out of space on the the maven .m2 repository's Persistent Volume (PV). The steps to take are:
