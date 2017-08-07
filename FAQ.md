@@ -198,12 +198,18 @@ In [OpenShift Online](https://console.starter-us-east-2.openshift.com/console/),
  6. Type the following command:
 
 ```
-gofabric8 clean tenant
+gofabric8 tenant delete
 ```
-
 This will remove all pipelines, jenkins jobs and deployed apps. It will also clean out the various `Persistent Volumes` in your account for the jenkins jobs, the content repository (where released and versioned artifacts go like pom.xml files, jars, kubernetes manifests etc) and the local maven repository used as a persistent cache to speed up builds and reduce noise in build logs.
 
-If you wish to just clean up different parts of your tenant you can try the fine grained commands like:
+You will then need to [Update Tenant](#how-do-i-update-my-tenant-) to update your tenant services.
+
+You can check the status of your tenant via:
+```
+gofabric8 tenant check
+```
+
+If you wish to just clean up different parts of your tenant you can try the more fine grained `clean` commands:
 
 ```
 gofabric8 clean jenkins
@@ -215,17 +221,6 @@ You can use the help to get more information:
 
 ```
 gofabric8 help clean
-gofabric8 help clean jenkins
-```
-You can also delete the OpenShift resources for your tenant via:
-```
-gofabric8 delete tenant
-``` 
-which will remove all the namespaces and resources used; you then need to Update your Tenant if you wish to reuse OpenShift.io again.
-
-You can also check the status of your tenant via:
-```
-gofabric8 tenant check
 ```
 
 ### Which version should my Jenkins be at at ?
