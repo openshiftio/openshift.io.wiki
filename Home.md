@@ -18,3 +18,6 @@ No. OpenShift.io has bugs that affect site reliability. Please do not upload sen
 
 ## What open source components are found in OpenShift.io?
 Components include fabric8, Eclipse Che, Jenkins, Obsidian Toaster, OpenShift, Wildfly, and Bayesian.
+
+## How to get started?
+Once your account has been approved, go try the [OpenShift.IO Workshop](https://docs.google.com/document/d/1KsV8oHRe7DYCVCMfVrB2yd3hU4iBi11YI5MyuXoozQw/edit?usp=sharing).
