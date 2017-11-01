@@ -15,8 +15,8 @@ The OpenShift.IO project relies heavily on issue labels as a way to communicate 
 ||
 | **Bug Severities**| _________________________________________________________________________ |
 | `severity/blocker`| Causes system to crash and be non-recoverable or prevents developers from working on code.  Must be resolved immediately. Can only be applied to `kind/bugs`.
-| `severity/P1`| Has a major impact to usage or development of the system. Issues / PRs with P1 status should be prioritized during sprint planning. Can be applied to all kinds of issues. Not all issues need a severity. If an enhancement or bug will take >1 sprint to address consider using the `roadmap/*` labels instead.
-| `severity/P2`| Has a minor but important impact to the usage or development of the system. Should be considered when planning sprints. Can be applied to all kinds of issues. Not all issues need a severity. If an enhancement or bug will take >1 sprint to address consider using the `roadmap/*` labels instead.
+| `severity/P1`| Has a major impact to usage or development of the system. Issues / PRs with P1 status should be prioritized during sprint planning. Can only be applied to `kind/bugs`.
+| `severity/P2`| Has a minor but important impact to the usage or development of the system. Should be considered when planning sprints. Can be applied to all kinds of issues. Can only be applied to `kind/bugs`.
 ||
 | **Issue Level**| _________________________________________________________________________ |
 | `level/beginner` | A relatively easy issue that's well suited to being addressed by a pull request from the community.
