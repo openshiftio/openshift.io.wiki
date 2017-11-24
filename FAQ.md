@@ -14,10 +14,10 @@ The reason is unknown as of now, however the debugging session was successful in
 This will cause issues with creating your QuickStart projects and pipelines.
 ( need to fill in details ) 
 
-### How do I change my password ?
+### How do I change my password?
 Visit Red Hat Developers and change your password there.
 
-### How do I update my tenant ?
+### How do I update my tenant?
 
 Your own jenkins, che, etc is running in your OpenShift Online account in the https://console.starter-us-east-2.openshift.com cluster. The Deployment Configs have to be updated every few days. To do so, 
 * Login to OpenShift.io , if you face issues while trying to login, please see (  add link )
@@ -25,7 +25,7 @@ Your own jenkins, che, etc is running in your OpenShift Online account in the ht
 * Click "Update profile"
 * Scroll down to the bottom of the page and click "Update tenant". This doesn't provide any feedback as of now, but you could check for a `/api/user 200 OK` response in the browser console.
 
-### How do I confirm that my tenant is updated ?
+### How do I confirm that my tenant is updated?
 
 To confirm you need to be checking which build version of Jenkins/Che you are running, and compare it with the intended version.
 
@@ -45,7 +45,7 @@ https://github.com/fabric8io/fabric8-init-tenant/issues/74
 
 # Applications / Resources / OpenShift Online Questions
 
-### Where are my applications running ?
+### Where are my applications running?
 Currently, the tenant URL is https://console.starter-us-east-2.openshift.com 
 
 ### What resources are used in my OpenShift Online account?
@@ -223,7 +223,7 @@ You can use the help to get more information:
 gofabric8 help clean
 ```
 
-### Which version should my Jenkins be at at ?
+### Which version should my Jenkins be?
 
 To find out the intended version, visit http://central.maven.org/maven2/io/fabric8/online/packages/fabric8-online-jenkins/1.0.167/fabric8-online-jenkins-1.0.167-openshift.yml
 and look for the section:
@@ -237,7 +237,7 @@ provider: fabric8
 
 Re-construct the above URL by replacing **1.0.167** with the value in the file "TEAM_VERSION" in https://github.com/fabric8io/fabric8-init-tenant/commit/COMMIT_HASH where COMMIT_HASH is the hash in https://github.com/openshiftio/saas/blob/master/dsaas-services/f8-tenant.yaml#L2
 
-### Whenever my build completes it starts another one
+### Whenever my build completes, it starts another one
 
 This could have happened if lots of builds were triggered and never got provisioned due to quotas and there's lots of Build resources left over. 
 
@@ -259,7 +259,7 @@ Right-click on the project in the Project Explorer and select "Configuration" fr
 
 From a running workspace click on the gray arrow on the top left corner of the workspace (or go to URL `https://che-${ID}-che.8a09.starter-us-east-2.openshiftapps.com/dashboard`). The Che dashboard will open. Select the "Workspaces" page in the left menu, then you can select all the workspaces you don't need and delete them. 
 
-### Which version should my Che be at ?
+### Which version should my Che be?
 
 To find out the intended version, open a shell and execute the following command:
 
@@ -267,7 +267,7 @@ To find out the intended version, open a shell and execute the following command
 curl -sSL http://central.maven.org/maven2/io/fabric8/online/apps/che/maven-metadata.xml | grep latest | sed -e 's,.*<latest>\([^<]*\)</latest>.*,\1,g'
 ```
 
-### How do I retrieve Che logs
+### How do I retrieve Che logs?
 
 There are at least 3 interesting Che logs you can look at if you are looking for details of Che bahviour:
 
@@ -296,7 +296,3 @@ oc rsh ${WS_POD_ID} \
 oc rsh ${WS_POD_ID} \
      sh -c "cat /home/user/che/ls-bayesian/bayesian.log" 
 ```
-
-
-
-
