@@ -4,19 +4,20 @@ The OpenShift.IO project relies heavily on issue labels as a way to communicate 
 ### Issue Types
 | Label        | Description
 | ------------ |-------------
-| `kind/bug`| Outline of a bug - must adhere to the bug report template. If a bug is identified during a question investigation a new issue can be created for the bug and the question closed. Cannot overlap with "user-story", "question", "enhancement", "epic", "task" or "docs".
-| `kind/docs`| A work item tied to documentation.  Cannot overlap with "user-story", "question", "enhancement", "bug", "epic" or "task".
-| `kind/enhancement`| A feature request - must adhere to the feature request template. Cannot overlap with "user-story", "question", "bug", "epic", "task" or "docs".
-| `kind/epic`| A long-lived, PM-driven feature request. Must include a checklist of items that must be completed, which can reference enhancements or bugs.  Cannot overlap with "user-story", "question", "enhancement", "bug", "task" or "docs".
-| `kind/planning`| Issues that are forward looking and useful for Planning.  Can overlap.
-| `kind/question`| Questions that haven't been identified as being feature requests or bugs.  Cannot overlap with "user-story", "enhancement", "bug", "epic", "task" or "docs".
-| `kind/task`| Internal things, technical debt, and to-do tasks to be performed. Cannot overlap with "user-story", "question", "enhancement", "bug", "epic" or "docs".
-| `kind/user-story`| A feature request from the users point of view. User Stories make up Epics Must include a checklist of items that must be completed, which can reference enhancements or bugs.  Cannot overlap with "epic", "question", "enhancement", "bug", "task" or "docs".
+| `type/bug`| Outline of a bug - must adhere to the bug report template. If a bug is identified during a question investigation a new issue can be created for the bug and the question closed. Cannot overlap with "user-story", "question", "enhancement", "epic", "task" or "docs".
+| `type/docs`| A work item tied to documentation.  Cannot overlap with "user-story", "question", "enhancement", "bug", "epic" or "task".
+| `type/enhancement`| A feature request - must adhere to the feature request template. Cannot overlap with "user-story", "question", "bug", "epic", "task" or "docs".
+| `type/epic`| A long-lived, PM-driven feature request. Must include a checklist of items that must be completed, which can reference enhancements or bugs.  Cannot overlap with "user-story", "question", "enhancement", "bug", "task" or "docs".
+| `type/planning`| Issues that are forward looking and useful for Planning.  Can overlap.
+| `type/question`| Questions that haven't been identified as being feature requests or bugs.  Cannot overlap with "user-story", "enhancement", "bug", "epic", "task" or "docs".
+| `type/task`| Internal things, technical debt, and to-do tasks to be performed. Cannot overlap with "user-story", "question", "enhancement", "bug", "epic" or "docs".
+| `type/user-story`| A feature request from the users point of view. User Stories make up Epics Must include a checklist of items that must be completed, which can reference enhancements or bugs.  Cannot overlap with "epic", "question", "enhancement", "bug", "task" or "docs".
 ||
 | **Bug Severities**| _________________________________________________________________________ |
-| `severity/blocker`| Causes system to crash and be non-recoverable or prevents developers from working on code.  Must be resolved immediately. Can only be applied to `kind/bugs`.
-| `severity/P1`| Has a major impact to usage or development of the system. Issues / PRs with P1 status should be prioritized during sprint planning. Can only be applied to `kind/bugs`.
-| `severity/P2`| Has a minor but important impact to the usage or development of the system. Should be considered when planning sprints. Can be applied to all kinds of issues. Can only be applied to `kind/bugs`.
+| `Severity 1 (urgent)`| (SEV1-urgent) A problem that severely impacts your use of the software in a production environment (such as loss of production data or in which your production systems are not functioning). The situation halts your business operations and no procedural workaround exists.Can only be applied to `type/bugs`.
+| `Severity 2 (high)`| (SEV2-high) A problem where the software is functioning but your use in a production environment is severely reduced. The situation is causing a high impact to portions of your business operations and no procedural workaround exists.Can only be applied to `type/bugs`.
+| `Severity 3 (medium)`| (SEV3-medium) A problem that involves partial, non-critical loss of use of the software in a production environment or development environment. For production environments, there is a medium-to-low impact on your business, but your business continues to function, including by using a procedural workaround. For development environments, where the situation is causing your project to no longer continue or migrate into production. Can only be applied to `type/bugs`.
+| `Severity 4 (low)`| (SEV4-low) A general usage question, reporting of a documentation error, or recommendation for a future product enhancement or modification. For production environments, there is low-to-no impact on your business or the performance or functionality of your system. For development environments, there is a medium-to-low impact on your business, but your business continues to function, including by using a procedural workaround. Can only be applied to `type/bugs`.
 ||
 | **Issue Level**| _________________________________________________________________________ |
 | `level/beginner` | A relatively easy issue that's well suited to being addressed by a pull request from the community.
