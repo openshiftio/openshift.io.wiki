@@ -59,4 +59,5 @@ The OpenShift.IO project relies heavily on issue labels as a way to communicate 
 | `area/planner` | Issue related to the planner.
 | **Pull Request Target**| _________________________________________________________________________ |
 | `target/branch` | Indicates that a PR will be merged into a branch other than master. When merging to master branch `target/` label should not be used as it is an assume default target for most PRs.
-
+| **Other** | |
+| `crucial-dep` | Indicates this issue is a crucial dependency for another team. Apply when an issue needs a resolution/fix by another team. When applied make sure you indicate why/which other issue this is blocking. |
