@@ -35,6 +35,7 @@ The OpenShift.IO project relies heavily on issue labels as a way to communicate 
 | `status/open-for-dev` | An issue has had its specification reviewed and confirmed. Waiting for an engineer to accept the issue and take it into active development.  Cannot overlap with "analyzing", “blocked”, “code-review”, "duplicate", “help-wanted”, “in-progress”, “info-needed”, “invalid”, “pending-merge”, or "wontfix".
 | `status/pending-merge` | This issue has completed development and awaiting authorization to be merged into master. Sometimes issues can be completed, but are placed on hold to merge in"analyzing", “blocked”, “code-review”, "duplicate", “help-wanted”, “in-progress”, “info-needed”, “invalid”, “open-for-dev”, or "wontfix". Issues with a `pending-merge` label need to reference the PR(s) that are pending.
 | `status/wontfix` | This issue will not be worked or fixed, it needs to be reevaluated, rewritten and confirmed or closed. Cannot overlap with "analyzing", “blocked”, “code-review”, "duplicate", “help-wanted”, “in-progress”, “info-needed”, “invalid”, “open-for-dev”, or “pending-merge".
+| `status/pending-qa-verification` | This issue is pending QA verification. Once verification is done “verified-fix-in-prod-preview” / “verified-fix-in-prod” label should be set and the issue could be closed
 ||
 | **Dev Open Pull Request Status**| _________________________________________________________________________ |
 | `status/work-in-progress` | This PR is not ready to be merged. There is additional testing, development or input required.
