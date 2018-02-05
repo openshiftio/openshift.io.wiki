@@ -202,7 +202,7 @@ gofabric8 tenant delete
 ```
 This will remove all pipelines, jenkins jobs and deployed apps. It will also clean out the various `Persistent Volumes` in your account for the jenkins jobs, the content repository (where released and versioned artifacts go like pom.xml files, jars, kubernetes manifests etc) and the local maven repository used as a persistent cache to speed up builds and reduce noise in build logs.
 
-You will then need to [Update Tenant](#how-do-i-update-my-tenant-) to update your tenant services.
+You will then need to [Update Tenant](#how-do-i-update-my-tenant) to update your tenant services.
 
 You can check the status of your tenant via:
 ```
