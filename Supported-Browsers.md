@@ -1,16 +1,16 @@
 # Supported Browsers
 
-OpenShift.io is designed to support the latest releases of most browsers. Currently, we recommend using [Chrome](https://www.google.com/chrome/) in either Guest Mode or Incognito Mode.
+OpenShift.io is designed to support the latest releases of most browsers. Currently, we recommend using [Chrome](https://www.google.com/chrome/).
 
 ## Chrome
-* version 60.0.3112.90 (64-bit)
+* version >= 60 (64-bit)
 
 ## Firefox
-* version 54.0.1 (64-bit)
+* version >= 54 (64-bit)
 
 ## Safari
-* version 10.1.2
-* macOS Sierra 10.12.6
+* version >= 10
+* macOS Sierra 10.12.6 or newer
 
 ## Internet Explorer
 * not supported at this time
