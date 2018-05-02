@@ -3,10 +3,10 @@
 OpenShift.io is designed to support the latest releases of most browsers. Currently, we recommend using [Chrome](https://www.google.com/chrome/).
 
 ## Chrome
-* version >= 60 (64-bit)
+* version >= 63 (64-bit)
 
 ## Firefox
-* version >= 54 (64-bit)
+* version >= 57 (64-bit)
 
 ## Safari
 * version >= 10
