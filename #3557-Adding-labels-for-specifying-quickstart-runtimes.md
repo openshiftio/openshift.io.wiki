@@ -58,6 +58,11 @@ The OpenShift.IO project relies heavily on issue labels as a way to communicate 
 | `area/navigation` | Issue related to the navigation.
 | `area/pipelines` | Issue related to pipelines.
 | `area/planner` | Issue related to the planner.
+| `area/launcher` | Issue related to the launcher.
+| `area/launcher/runtime/node.js` | Issue related to the node.js quickstarts.
+| `area/launcher/runtime/spring-boot` | Issue related to the spring-boot quickstarts.
+| `area/launcher/runtime/wildfly` | Issue related to the wildfly quickstarts.
+| `area/launcher/runtime/vertx` | Issue related to the vertx quickstarts.
 | **Pull Request Target**| _________________________________________________________________________ |
 | `target/branch` | Indicates that a PR will be merged into a branch other than master. When merging to master branch `target/` label should not be used as it is an assume default target for most PRs.
 | **Other** | |
