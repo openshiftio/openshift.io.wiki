@@ -11,4 +11,4 @@ A deliverable is to be considered “done” when:
 * Code merged in the main branch and running in Prod-preview 
 * User docs completed, reviewed and published 
 * Code deployed in Production  
-* CEE prepared to support the feature in Production (for Pro tier only) # # # # 
+* CEE prepared to support the feature in Production (for CEE Supported version only) # # # # 
